@@ -910,5 +910,3 @@ Start managing your tasks today:
 ```bash
 python -m todo add "Start using TODO App!" --pri High
 ```
-"# TO-DO-APP" 
-"# TO-DO-APP" 
